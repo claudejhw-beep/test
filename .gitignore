@@ -1,0 +1,16 @@
+# 환경 변수 / API 키 (절대 커밋 금지)
+.env
+.env.local
+*.key
+
+# 의존성 / 빌드 산출물
+node_modules/
+dist/
+build/
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
